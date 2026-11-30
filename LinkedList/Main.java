@@ -36,7 +36,7 @@ public class Main {
         Solution solution1 = new Solution();
         ListNode merged1 = solution1.mergeTwoLists(example11, example12);
 
-        Main.printList(merged1);
+        printList(merged1);
         
         // === Example 2 ===
         int[] list21 = {};
@@ -47,7 +47,7 @@ public class Main {
         Solution solution2 = new Solution();
         ListNode merged2 = solution2.mergeTwoLists(example21, example22);
         
-        Main.printList(merged2);
+        printList(merged2);
 
         // === Example 3 ===
         int[] list31 = {};
@@ -58,6 +58,6 @@ public class Main {
         Solution solution3 = new Solution();
         ListNode merged3 = solution3.mergeTwoLists(example31, example32);
         
-        Main.printList(merged3);
+        printList(merged3);
     }
 }
